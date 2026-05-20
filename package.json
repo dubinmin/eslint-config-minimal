@@ -1,0 +1,9 @@
+{
+  "name": "eslint-config-minimal",
+  "version": "1.0.0",
+  "description": "minimal eslint config",
+  "main": "index.js",
+  "peerDependencies": {
+    "eslint": ">=8.0.0"
+  }
+}
